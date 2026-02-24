@@ -1,0 +1,28 @@
+---
+- Productivity:
+    - Gmail:
+        - icon: https://ssl.gstatic.com/ui/v1/icons/mail/rfr/gmail.ico
+          href: https://mail.google.com/mail/u/0/#inbox
+          description: Email client for communication and organization
+    - Github:
+        - icon: https://github.githubassets.com/favicons/favicon.svg
+          href: https://github.com/sfuentescamara
+          description: Code control versioning
+    - Drive:
+        - icon: https://fonts.gstatic.com/s/i/productlogos/drive_2020q4/v8/web-64dp/logo_drive_2020q4_color_2x_web_64dp.png
+          href: https://drive.google.com/drive/my-drive?hl=es
+          description: Cloud storage for files and documents
+
+- Accenture:
+    - Onboarding Portal:
+        - icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ercDncGsEV9NkGdp78EyagH6U3ZFKiLyfQ&s
+          href: https://identity.wd103.myworkday.com/wday/authgwy/accenture/upc/login
+          description: Accenture Onboarding Portal
+    - Learning Path:
+        - icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ercDncGsEV9NkGdp78EyagH6U3ZFKiLyfQ&s
+          href: https://candidate.accenture.com/B2CPrejoinerPROD.onmicrosoft.com/B2C_1A_SignIn_SkillsoftPercipio_SAML/samlp/sso/login?SAMLRequest=nZJBb9swDIX%2FiqG7bUnOnFpIMqTNYQE61IizHXYxZFpOtdqUJ8rDfv5gp0G7Sw87Cu%2Fx8SOpDemhH9V%2BCs94Mr8mQyH6M%2FRIahG2bPKonCZLCvVgSAVQ1f7ro5IJV6N3wYHrWXQ8bFkNsmnyjq8KyDK9lnmmBbDou%2FFkHW6ZTDiLjkSTOSIFjWHLJJd5zGUsV2eeq0yq7C4pcvmDReVr9L3F1uLlY47maiL15Xwu4%2FKpOrPoYChY1GFp%2FRzCSCpNQWNrWx1MogEMhsmbBNyQ3suH0pufzqLx5enpkDgcLHhHrgs3Qy32dWUveMS6erF9P2ul8WBH6%2BoZJV02lhK5tHcXiyzaExk%2FEzw4pGkwvjL%2BtwXz7fT4xqRHm4yvOUuvOeaakILu%2B0bDy2dwiAaWYWY5BtFlomkgboTQ8SrPRaw7aOPC8O6ua7k2zadY5FwUci3WBc9WbLeZK9VyAP%2Fuxh%2BvVt9GYLvZdgOdT9%2Bq%2F0TZpO9IdtfXv19w9xc%3D&RelayState=1b2e3b2f93c420d67578
+          description: Accenture Learning Path
+    - Blogs Careers:
+        - icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ercDncGsEV9NkGdp78EyagH6U3ZFKiLyfQ&s
+          href: https://www.accenture.com/us-en/blogs/blogs-careers
+          description: Accenture Careers Blog

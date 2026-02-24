@@ -1,0 +1,21 @@
+- Monitoring:
+    - Grafana:
+        href: http://grafana.dev.local
+        namespace: dev
+        app: grafana
+        description: Metrics dashboard
+- Media:
+    - Immich:
+        href: http://192.168.1.95:2283
+        description: Photo gallery
+- Tools:
+    - Vikunja:
+        href: http://192.168.1.95:30456
+        namespace: vikunja
+        app: vikunja
+        description: Task manager
+    - Registry:
+        href: http://registry.dev.local:5000/v2/_catalog
+        namespace: dev
+        app: registry
+        description: Private Docker registry
