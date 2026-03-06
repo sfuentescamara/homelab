@@ -6,7 +6,7 @@ vikunja:
     main:
       enabled: true
       hosts:
-        - host: vikunja.dev.local
+        - host: vikunja.homelab
           paths:
             - path: /
   configMaps:
@@ -15,7 +15,11 @@ vikunja:
       data:
         config.yml: |
           service:
-            publicurl: "http://vikunja.dev.local"
+            publicurl: "http://vikunja.homelab"
+            allowedorigins:
+              - "http://vikunja.homelab"
+              - "http://192.168.1.95:30456"
+              - "http://10.8.0.1:30456"
           database:
             type: postgres
             host: postgres.dev.svc.cluster.local

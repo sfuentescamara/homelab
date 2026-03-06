@@ -5,7 +5,7 @@ metadata:
   namespace: dev
 spec:
   rules:
-    - host: grafana.dev.local
+    - host: grafana.homelab
       http:
         paths:
           - path: /

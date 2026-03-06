@@ -60,7 +60,7 @@ spec:
             - containerPort: 3000
           env:
             - name: HOMEPAGE_ALLOWED_HOSTS
-              value: "homepage.dev.local,192.168.1.95:30300"
+              value: "homepage.homelab,192.168.1.95:30300,10.8.0.1:30300"
           volumeMounts:
             - name: config
               mountPath: /app/config
@@ -127,7 +127,7 @@ metadata:
     traefik.ingress.kubernetes.io/router.entrypoints: web
 spec:
   rules:
-    - host: homepage.dev.local
+    - host: homepage.homelab
       http:
         paths:
           - path: /

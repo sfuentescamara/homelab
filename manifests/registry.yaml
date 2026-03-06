@@ -49,7 +49,7 @@ metadata:
     traefik.ingress.kubernetes.io/router.entrypoints: web
 spec:
   rules:
-    - host: registry.dev.local
+    - host: registry.homelab
       http:
         paths:
           - path: /

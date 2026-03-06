@@ -1,6 +1,6 @@
 - Monitoring:
     - Grafana:
-        href: http://grafana.dev.local
+        href: http://grafana.homelab
         namespace: dev
         app: grafana
         description: Metrics dashboard
@@ -10,12 +10,17 @@
         description: Photo gallery
 - Tools:
     - Vikunja:
-        href: http://192.168.1.95:30456
+        href: http://vikunja.homelab
         namespace: vikunja
         app: vikunja
         description: Task manager
+    - PiHole:
+        href: http://pihole.homelab/admin/login
+        namespace: pihole
+        app: pihole
+        description: DNS ad blocker
     - Registry:
-        href: http://registry.dev.local:5000/v2/_catalog
+        href: http://registry.homelab:5000/v2/_catalog
         namespace: dev
         app: registry
         description: Private Docker registry
